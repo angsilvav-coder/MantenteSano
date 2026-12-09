@@ -1,7 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.AnchorPane?>
 
-<AnchorPane prefHeight="560.0" prefWidth="900.0" stylesheets="@estilos.css"
-            xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
-            fx:controller="cl.duoc.mantentesano.controller.MainController" />
+
+<AnchorPane prefHeight="560.0" prefWidth="900.0" stylesheets="@estilos.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cl.duoc.mantentesano.controller.MainController">
+   <children>
+      <Label layoutX="24.0" layoutY="12.0" prefHeight="30.0" prefWidth="852.0" style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #2e6b4f;" text="MantenteSano" />
+      <Label layoutX="24.0" layoutY="40.0" prefHeight="22.0" prefWidth="852.0" style="-fx-font-size: 13px; -fx-text-fill: #3d5248;" text="Listado de evaluaciones corporales" />
+      <Label layoutX="24.0" layoutY="76.0" prefHeight="27.0" prefWidth="105.0" text="Buscar:" />
+      <TextField fx:id="TXTBuscar" layoutX="130.0" layoutY="73.0" prefHeight="32.0" prefWidth="455.0" promptText="Código o RUT" />
+      <Button fx:id="BTNNuevo" onAction="#abrirNuevo" layoutX="700.0" layoutY="73.0" mnemonicParsing="false" prefHeight="32.0" prefWidth="176.0" style="-fx-background-color: #2e6b4f; -fx-text-fill: white; -fx-font-weight: bold;" text="Nueva evaluación" />
+      <TableView fx:id="TVEvaluaciones" layoutX="24.0" layoutY="120.0" prefHeight="355.0" prefWidth="852.0">
+        <columns>
+          <TableColumn fx:id="COLCodigo" prefWidth="100.0" text="Código" />
+          <TableColumn fx:id="COLTipo" prefWidth="125.0" text="Tipo" />
+            <TableColumn fx:id="COLCliente" prefWidth="260.0" text="Cliente" />
+            <TableColumn fx:id="COLEstado" prefWidth="130.0" text="Estado" />
+            <TableColumn fx:id="COLCosto" prefWidth="120.0" text="Costo" />
+            <TableColumn fx:id="COLIMC" prefWidth="110.0" text="IMC" />
+        </columns>
+      </TableView>
+      <Button fx:id="BTNActualizar" onAction="#cargarEvaluaciones" layoutX="24.0" layoutY="496.0" mnemonicParsing="false" prefHeight="36.0" prefWidth="140.0" text="Actualizar" />
+      <Button fx:id="BTNEditar" onAction="#editarSeleccion" layoutX="560.0" layoutY="496.0" mnemonicParsing="false" prefHeight="36.0" prefWidth="145.0" text="Editar" />
+      <Button fx:id="BTNEliminar" onAction="#eliminarSeleccion" layoutX="720.0" layoutY="496.0" mnemonicParsing="false" prefHeight="36.0" prefWidth="156.0" style="-fx-text-fill: #b3261e;" text="Eliminar" />
+   </children>
+</AnchorPane>
