@@ -26,4 +26,5 @@ Aplicación de escritorio hecha en Java y JavaFX con Maven para gestionar client
 
 1. Clonar el repositorio:
    ```bash
-   git clone [https://github.com/angsilvav-coder/MantenteSano.git](https://github.com/angsilvav-coder/MantenteSano.git)
+   git clone https://github.com/angsilvav-coder/MantenteSano.git
+   
